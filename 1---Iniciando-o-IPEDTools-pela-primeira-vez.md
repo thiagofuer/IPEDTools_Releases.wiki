@@ -1,4 +1,7 @@
-Ao iniciar o executável pela primeira vez, o IPEDTools solicita-rá que informe a localização do executável do IPED (arquivo iped.jar)
+Se baixou o ipedtools.exe basta dar dois cliques para iniciar.<br> Se baixou o ipedtools.jar pode tentar iniciar com dois cliques do mouse também, mas caso não consiga, abra o terminal e execute o seguinte comando:
+`java -jar ipedtools.jar`
+
+Ao iniciar pela primeira vez, o IPEDTools solicitara que informe a localização do executável do IPED (arquivo iped.jar)
 Essa ação é necessária para que o programa possa identificar qual versão do IPED será trabalhada.
 
 ![image](https://user-images.githubusercontent.com/1029909/168374344-df610173-cd4f-4c49-8264-9178508eaf69.png)
